@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>喵喵知識站：新手貓咪照護指南</title>
+  <style>
+    :root { --ink:#3f3a35; --cream:#fffaf2; --peach:#f7d9c4; --coral:#df8066; --green:#718d79; --muted:#766f66; }
+    * { box-sizing:border-box; }
+    body { margin:0; min-height:100vh; overflow:hidden; font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif; color:var(--ink); background:linear-gradient(135deg,#f8ead8 0%,#fffaf2 55%,#e8efe7 100%); }
+    .deck { height:100vh; position:relative; }
+    .slide { display:none; width:min(1120px,calc(100vw - 80px)); height:calc(100vh - 100px); margin:24px auto 76px; padding:clamp(32px,5vw,68px); border:1px solid rgba(112,92,72,.10); border-radius:28px; background:rgba(255,253,248,.94); box-shadow:0 18px 50px rgba(95,72,48,.13); }
+    .slide.active { display:flex; flex-direction:column; animation:fade .28s ease-out; }
+    @keyframes fade { from { opacity:.2; transform:translateY(8px); } to { opacity:1; transform:none; } }
+    .eyebrow { color:var(--coral); font-weight:800; letter-spacing:.12em; font-size:.82rem; margin-bottom:12px; }
+    h1 { font-size:clamp(2.4rem,6vw,5rem); line-height:1.12; margin:.1em 0 .25em; max-width:900px; }
+    h2 { font-size:clamp(2rem,4.2vw,3.5rem); line-height:1.2; margin:.1em 0 .45em; }
+    h3 { font-size:1.25rem; margin:.4em 0 .25em; }
+    p, li { font-size:clamp(1.05rem,1.7vw,1.38rem); line-height:1.75; }
+    p { margin:.35em 0; }
+    ul { margin:.35em 0 .7em; padding-left:1.25em; }
+    .lead { max-width:820px; color:var(--muted); font-size:clamp(1.15rem,2vw,1.55rem); }
+    .grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px 28px; margin-top:18px; }
+    .card { border-radius:18px; background:#f7efe3; padding:18px 22px; }
+    .card.green { background:#edf3ec; }
+    .card.coral { background:#fde9df; }
+    .number { display:inline-grid; place-items:center; width:42px; height:42px; margin-right:10px; border-radius:50%; background:var(--coral); color:white; font-weight:900; }
+    .check { color:var(--green); font-weight:900; }
+    .warning { border-left:5px solid var(--coral); background:#fff4ed; padding:14px 18px; border-radius:10px; }
+    .source { margin-top:auto; font-size:.86rem; color:var(--muted); line-height:1.5; }
+    .source a { color:#7d5a49; }
+    .controls { position:absolute; z-index:10; left:0; right:0; bottom:18px; display:flex; align-items:center; justify-content:center; gap:14px; }
+    button { border:none; border-radius:999px; padding:12px 20px; font-size:1rem; font-family:inherit; cursor:pointer; background:var(--ink); color:white; transition:.18s ease; }
+    button:hover:not(:disabled) { transform:translateY(-2px); background:#5b554f; }
+    button:disabled { opacity:.28; cursor:not-allowed; }
+    .progress { min-width:92px; text-align:center; color:var(--muted); font-weight:700; }
+    .paw { position:absolute; right:48px; bottom:34px; font-size:2.2rem; opacity:.16; }
+    @media (max-width:760px) { .slide { width:calc(100vw - 28px); height:calc(100vh - 92px); margin:10px auto 82px; padding:28px 24px; border-radius:20px; } .grid { grid-template-columns:1fr; gap:10px; } .card { padding:12px 16px; } p,li { line-height:1.55; } h2 { margin-bottom:.25em; } }
+  </style>
+</head>
+<body>
+<main class="deck" aria-label="喵喵知識站簡報">
+  <section class="slide active">
+    <div class="eyebrow">喵喵知識站 · 新手指南</div>
+    <h1>喵喵知識站：新手貓咪照護指南</h1>
+    <p class="lead">從飲食、飲水到居家環境、健康觀察和互動遊戲，用簡單重點陪新手飼主開始照顧貓咪。</p>
+  </section>
+
+  <section class="slide">
+    <div class="eyebrow">01 · 飲食照護</div>
+    <h2>選對飼料，先顧營養需求</h2>
+    <div class="grid">
+      <div class="card"><h3>基本原則</h3><p>貓咪需要動物性蛋白質及其他必需營養素。</p></div>
+      <div class="card green"><h3>飼料選擇</h3><p>選擇符合貓咪年齡與營養需求的完整均衡飼料。</p></div>
+    </div>
+    <p class="warning">飼料份量、年齡適用性及個別健康需求，應以產品標示及獸醫建議為準。</p>
+  </section>
+
+  <section class="slide">
+    <div class="eyebrow">02 · 飲食照護</div>
+    <h2>乾糧與濕食各有特色</h2>
+    <div class="grid">
+      <div class="card"><h3><span class="number">乾</span>乾糧</h3><p>方便保存與定量，但需要留意水分攝取。</p></div>
+      <div class="card green"><h3><span class="number">濕</span>濕食</h3><p>含水量較高，有助於增加日常水分攝取。</p></div>
+    </div>
+    <p>可依貓咪的健康狀況及飲食習慣安排，也可搭配乾淨飲用水。</p>
+  </section>
+
+  <section class="slide">
+    <div class="eyebrow">03 · 飲食照護</div>
+    <h2>餵食與更換飼料要有耐心</h2>
+    <ul>
+      <li>依產品標示及貓咪需求控制餵食量。</li>
+      <li>更換飼料時應循序漸進，避免突然更換。</li>
+      <li>每天提供乾淨、新鮮的飲用水。</li>
+    </ul>
+    <p class="warning"><strong>不要餵食：</strong>巧克力、洋蔥、蒜頭、葡萄及葡萄乾。</p>
+  </section>
+
+  <section class="slide">
+    <div class="eyebrow">04 · 飲水與水分</div>
+    <h2>讓乾淨水容易被找到</h2>
+    <div class="grid">
+      <div class="card"><h3>多放幾處</h3><p>在家中不同位置放置乾淨的水碗。</p></div>
+      <div class="card green"><h3>每天更換</h3><p>提供新鮮飲用水，並定期清洗水碗。</p></div>
+      <div class="card coral"><h3>安靜容易接近</h3><p>水碗應遠離髒污，放在貓咪容易到達的位置。</p></div>
+      <div class="card"><h3>觀察偏好</h3><p>可以嘗試飲水機或不同材質、形狀的水碗。</p></div>
+    </div>
+  </section>
+
+  <section class="slide">
+    <div class="eyebrow">05 · 飲水與健康觀察</div>
+    <h2>飲水量突然變化要留意</h2>
+    <p>留意貓咪的：</p>
+    <ul>
+      <li><strong>飲水習慣：</strong>突然明顯增加或減少。</li>
+      <li><strong>尿量與排尿：</strong>是否有異常或困難。</li>
+      <li><strong>精神狀態：</strong>是否變得嗜睡或減少活動。</li>
+    </ul>
+    <p class="warning">若飲水量、尿量或排尿出現異常，應諮詢獸醫師，不要延誤就醫。</p>
+  </section>
+
+  <section class="slide">
+    <div class="eyebrow">06 · 居家環境與安全</div>
+    <h2>建立安全舒適的生活空間</h2>
+    <div class="grid">
+      <div class="card"><h3>休息區</h3><p>準備舒適的睡眠區域。</p></div>
+      <div class="card green"><h3>活動區</h3><p>提供貓抓板及適當跳台或活動空間。</p></div>
+      <div class="card coral"><h3>貓砂區</h3><p>放在安靜、容易到達的位置並定期清理。</p></div>
+      <div class="card"><h3>環境清潔</h3><p>定期清潔食碗、水碗、貓砂盆及休息區域。</p></div>
+    </div>
+  </section>
+
+  <section class="slide">
+    <div class="eyebrow">07 · 居家安全</div>
+    <h2>把危險物品放在貓咪碰不到的地方</h2>
+    <ul>
+      <li>留意窗戶及陽台安全，避免意外墜落。</li>
+      <li>收好電線、細繩及容易吞食的小物品。</li>
+      <li>避免接觸有毒植物及清潔用品。</li>
+      <li>外出時確認門窗安全，避免走失。</li>
+    </ul>
+    <p class="warning">常見植物或產品是否有毒需要可靠資料；原始資料未提供完整清單。</p>
+  </section>
+
+  <section class="slide">
+    <div class="eyebrow">08 · 健康觀察</div>
+    <h2>每天觀察五件事</h2>
+    <div class="grid">
+      <div class="card"><h3><span class="number">食</span>食慾</h3><p>是否正常進食，是否突然不吃。</p></div>
+      <div class="card green"><h3><span class="number">水</span>飲水</h3><p>飲水量是否有明顯變化。</p></div>
+      <div class="card coral"><h3><span class="number">排</span>排泄</h3><p>排尿、排便的頻率及狀態。</p></div>
+      <div class="card"><h3><span class="number">精</span>精神與外觀</h3><p>活動互動、毛髮、眼睛、耳朵及皮膚是否異常。</p></div>
+    </div>
+  </section>
+
+  <section class="slide">
+    <div class="eyebrow">09 · 行為與遊戲互動</div>
+    <h2>用觀察理解貓咪的需求</h2>
+    <p>貓咪可透過叫聲、尾巴、耳朵及身體姿勢表達情緒。</p>
+    <div class="grid">
+      <div class="card"><h3>呼嚕聲</h3><p>可能放鬆，也可能緊張或不舒服，需要搭配其他表現判斷。</p></div>
+      <div class="card green"><h3>蹭人</h3><p>可能留下氣味，也可能尋求互動。</p></div>
+      <div class="card coral"><h3>躲藏</h3><p>可能需要安全感；突然頻繁躲藏應留意壓力或健康問題。</p></div>
+      <div class="card"><h3>抓家具</h3><p>可能是正常抓磨，可提供合適的貓抓板。</p></div>
+    </div>
+  </section>
+
+  <section class="slide">
+    <div class="eyebrow">10 · 日常互動總結</div>
+    <h2>安全遊戲，尊重貓咪意願</h2>
+    <ul>
+      <li>使用逗貓棒等安全玩具，安排適當遊戲時間。</li>
+      <li>讓貓咪有追逐、探索及活動的機會。</li>
+      <li>遊戲結束後收好細繩及小型玩具。</li>
+      <li>不要強迫抱抱或遊戲；緊張或躲避時給予空間。</li>
+      <li>持續不吃、嘔吐、精神變差或排尿困難時，及時諮詢獸醫師。</li>
+    </ul>
+  </section>
+
+  <section class="slide">
+    <div class="eyebrow">資料來源</div>
+    <h2>本簡報依 Wiki 資料整理</h2>
+    <ul>
+      <li><a href="https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/feeding-your-cat" target="_blank">Cornell：Feeding Your Cat</a></li>
+      <li><a href="https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/hydration" target="_blank">Cornell：Hydration</a></li>
+      <li><a href="https://www.aspca.org/pet-care/cat-care/general-cat-care" target="_blank">ASPCA：General Cat Care</a></li>
+      <li><a href="https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/choosing-and-caring-your-new-cat" target="_blank">Cornell：Choosing and Caring for Your New Cat</a></li>
+      <li><a href="https://www.aspca.org/pet-care/cat-care/common-cat-behavior-issues" target="_blank">ASPCA：Common Cat Behavior Issues</a></li>
+    </ul>
+  </section>
+
+  <div class="paw">🐾</div>
+</main>
+
+<nav class="controls" aria-label="投影片控制">
+  <button id="prev" type="button" aria-label="上一頁">← 上一頁</button>
+  <div class="progress" id="progress">1 / 11</div>
+  <button id="next" type="button" aria-label="下一頁">下一頁 →</button>
+</nav>
+
+<script>
+  const slides = [...document.querySelectorAll('.slide')];
+  const prev = document.getElementById('prev');
+  const next = document.getElementById('next');
+  const progress = document.getElementById('progress');
+  let current = 0;
+
+  function show(index) {
+    current = Math.max(0, Math.min(index, slides.length - 1));
+    slides.forEach((slide, i) => slide.classList.toggle('active', i === current));
+    prev.disabled = current === 0;
+    next.disabled = current === slides.length - 1;
+    progress.textContent = `${current + 1} / ${slides.length}`;
+  }
+
+  prev.addEventListener('click', () => show(current - 1));
+  next.addEventListener('click', () => show(current + 1));
+  document.addEventListener('keydown', event => {
+    if (event.key === 'ArrowLeft') show(current - 1);
+    if (event.key === 'ArrowRight') show(current + 1);
+  });
+  show(0);
+</script>
+</body>
+</html>
