@@ -28,7 +28,8 @@
     .check { color:var(--green); font-weight:900; }
     .warning { border-left:5px solid var(--coral); background:#fff4ed; padding:14px 18px; border-radius:10px; }
     .source { margin-top:auto; font-size:.86rem; color:var(--muted); line-height:1.5; }
-    .source a { color:#7d5a49; }
+    .source-note { margin-top:auto; padding-top:10px; font-size:.82rem; color:var(--muted); line-height:1.45; }
+    .source-note strong { color:#8a634f; }
     .controls { position:absolute; z-index:10; left:0; right:0; bottom:18px; display:flex; align-items:center; justify-content:center; gap:14px; }
     button { border:none; border-radius:999px; padding:12px 20px; font-size:1rem; font-family:inherit; cursor:pointer; background:var(--ink); color:white; transition:.18s ease; }
     button:hover:not(:disabled) { transform:translateY(-2px); background:#5b554f; }
@@ -44,6 +45,7 @@
     <div class="eyebrow">喵喵知識站 · 新手指南</div>
     <h1>喵喵知識站：新手貓咪照護指南</h1>
     <p class="lead">從飲食、飲水到居家環境、健康觀察和互動遊戲，用簡單重點陪新手飼主開始照顧貓咪。</p>
+    <p class="source-note"><strong>對應資料：</strong>Wiki 首頁（wiki/index.md）；統整自本專案5篇知識頁面。</p>
   </section>
 
   <section class="slide">
@@ -54,6 +56,7 @@
       <div class="card green"><h3>飼料選擇</h3><p>選擇符合貓咪年齡與營養需求的完整均衡飼料。</p></div>
     </div>
     <p class="warning">飼料份量、年齡適用性及個別健康需求，應以產品標示及獸醫建議為準。</p>
+    <p class="source-note"><strong>Wiki：</strong>01_貓咪飲食照護.md；<strong>原始資料：</strong>Cornell Feline Health Center「Feeding Your Cat」。</p>
   </section>
 
   <section class="slide">
@@ -64,6 +67,7 @@
       <div class="card green"><h3><span class="number">濕</span>濕食</h3><p>含水量較高，有助於增加日常水分攝取。</p></div>
     </div>
     <p>可依貓咪的健康狀況及飲食習慣安排，也可搭配乾淨飲用水。</p>
+    <p class="source-note"><strong>Wiki：</strong>01_貓咪飲食照護.md；<strong>原始資料：</strong>Cornell「Feeding Your Cat」。</p>
   </section>
 
   <section class="slide">
@@ -75,6 +79,7 @@
       <li>每天提供乾淨、新鮮的飲用水。</li>
     </ul>
     <p class="warning"><strong>不要餵食：</strong>巧克力、洋蔥、蒜頭、葡萄及葡萄乾。</p>
+    <p class="source-note"><strong>Wiki：</strong>01_貓咪飲食照護.md；對應原始資料已列於第12頁。</p>
   </section>
 
   <section class="slide">
@@ -86,6 +91,7 @@
       <div class="card coral"><h3>安靜容易接近</h3><p>水碗應遠離髒污，放在貓咪容易到達的位置。</p></div>
       <div class="card"><h3>觀察偏好</h3><p>可以嘗試飲水機或不同材質、形狀的水碗。</p></div>
     </div>
+    <p class="source-note"><strong>Wiki：</strong>02_貓咪飲水與水分補充.md；<strong>原始資料：</strong>Cornell「Hydration」。</p>
   </section>
 
   <section class="slide">
@@ -98,6 +104,7 @@
       <li><strong>精神狀態：</strong>是否變得嗜睡或減少活動。</li>
     </ul>
     <p class="warning">若飲水量、尿量或排尿出現異常，應諮詢獸醫師，不要延誤就醫。</p>
+    <p class="source-note"><strong>Wiki：</strong>02_貓咪飲水與水分補充.md；每日精確飲水量與脫水判定仍列於Wiki的待查資訊。</p>
   </section>
 
   <section class="slide">
@@ -109,6 +116,7 @@
       <div class="card coral"><h3>貓砂區</h3><p>放在安靜、容易到達的位置並定期清理。</p></div>
       <div class="card"><h3>環境清潔</h3><p>定期清潔食碗、水碗、貓砂盆及休息區域。</p></div>
     </div>
+    <p class="source-note"><strong>Wiki：</strong>03_貓咪生活環境與居家安全.md；<strong>原始資料：</strong>ASPCA「General Cat Care」（可存取性待確認）。</p>
   </section>
 
   <section class="slide">
@@ -121,6 +129,7 @@
       <li>外出時確認門窗安全，避免走失。</li>
     </ul>
     <p class="warning">常見植物或產品是否有毒需要可靠資料；原始資料未提供完整清單。</p>
+    <p class="source-note"><strong>Wiki：</strong>03_貓咪生活環境與居家安全.md；完整植物及產品清單尚待查證。</p>
   </section>
 
   <section class="slide">
@@ -132,6 +141,7 @@
       <div class="card coral"><h3><span class="number">排</span>排泄</h3><p>排尿、排便的頻率及狀態。</p></div>
       <div class="card"><h3><span class="number">精</span>精神與外觀</h3><p>活動互動、毛髮、眼睛、耳朵及皮膚是否異常。</p></div>
     </div>
+    <p class="source-note"><strong>Wiki：</strong>04_貓咪健康觀察與日常照護.md；<strong>原始資料：</strong>Cornell「Choosing and Caring for Your New Cat」。</p>
   </section>
 
   <section class="slide">
@@ -144,6 +154,7 @@
       <div class="card coral"><h3>躲藏</h3><p>可能需要安全感；突然頻繁躲藏應留意壓力或健康問題。</p></div>
       <div class="card"><h3>抓家具</h3><p>可能是正常抓磨，可提供合適的貓抓板。</p></div>
     </div>
+    <p class="source-note"><strong>Wiki：</strong>05_貓咪行為與遊戲互動.md；<strong>原始資料：</strong>ASPCA「Common Cat Behavior Issues」（可存取性待確認）。</p>
   </section>
 
   <section class="slide">
@@ -156,6 +167,7 @@
       <li>不要強迫抱抱或遊戲；緊張或躲避時給予空間。</li>
       <li>持續不吃、嘔吐、精神變差或排尿困難時，及時諮詢獸醫師。</li>
     </ul>
+    <p class="source-note"><strong>對應 Wiki：</strong>01飲食、02飲水、04健康觀察及05行為互動；未新增未經查證的醫療建議。</p>
   </section>
 
   <section class="slide">
@@ -168,6 +180,7 @@
       <li><a href="https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/choosing-and-caring-your-new-cat" target="_blank">Cornell：Choosing and Caring for Your New Cat</a></li>
       <li><a href="https://www.aspca.org/pet-care/cat-care/common-cat-behavior-issues" target="_blank">ASPCA：Common Cat Behavior Issues</a></li>
     </ul>
+    <p class="source-note"><strong>來源查核註記：</strong>兩個ASPCA網址曾導向廣告追蹤網域，目前可存取性與逐項內容核對仍待確認；本頁保留原始網址，不自行替換來源。</p>
   </section>
 
   <div class="paw">🐾</div>
@@ -175,7 +188,7 @@
 
 <nav class="controls" aria-label="投影片控制">
   <button id="prev" type="button" aria-label="上一頁">← 上一頁</button>
-  <div class="progress" id="progress">1 / 11</div>
+  <div class="progress" id="progress">1 / 12</div>
   <button id="next" type="button" aria-label="下一頁">下一頁 →</button>
 </nav>
 
